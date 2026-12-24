@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798095640993,
+  "lastUpdate": 1798097300269,
   "repoUrl": "https://github.com/ComPWA/tensorwaves",
   "entries": {
     "TensorWaves benchmark results": [
@@ -31717,6 +31717,289 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.0007740498814387522",
             "extra": "mean: 1.9312975000008314 msec\nrounds: 292"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29308176+redeboer@users.noreply.github.com",
+            "name": "Remco de Boer",
+            "username": "redeboer"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "9277a29cb4d2956c687705fa1e8cd4609d603277",
+          "message": "FIX: require scalar output in TensorFlow gradients (#638)",
+          "timestamp": "2026-12-24T08:26:07+01:00",
+          "tree_id": "5dc3fd4b167ad0c53efc5a097c0c04b44a4602c6",
+          "url": "https://github.com/ComPWA/tensorwaves/commit/9277a29cb4d2956c687705fa1e8cd4609d603277"
+        },
+        "date": 1798097300061,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/ampform.py::TestJPsiToGammaPiPi::test_data[10000-jax]",
+            "value": 0.7750475193452454,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 1.2902434690001883 sec\nrounds: 1"
+          },
+          {
+            "name": "benchmarks/ampform.py::TestJPsiToGammaPiPi::test_data[10000-numpy]",
+            "value": 0.5865019799760928,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 1.7050240820001363 sec\nrounds: 1"
+          },
+          {
+            "name": "benchmarks/ampform.py::TestJPsiToGammaPiPi::test_data[10000-tensorflow]",
+            "value": 0.5144838605124027,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 1.943695569000056 sec\nrounds: 1"
+          },
+          {
+            "name": "benchmarks/ampform.py::TestJPsiToGammaPiPi::test_fit[10000-jax]",
+            "value": 2.80055371259715,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0063186432641656595",
+            "extra": "mean: 357.0722445000456 msec\nrounds: 2"
+          },
+          {
+            "name": "benchmarks/ampform.py::TestJPsiToGammaPiPi::test_fit[10000-numba]",
+            "value": 1.1028487034177403,
+            "unit": "iter/sec",
+            "range": "stddev: 0.012078254978227405",
+            "extra": "mean: 906.7426899999873 msec\nrounds: 2"
+          },
+          {
+            "name": "benchmarks/ampform.py::TestJPsiToGammaPiPi::test_fit[10000-tensorflow]",
+            "value": 1.558372951173562,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 641.6949160000058 msec\nrounds: 1"
+          },
+          {
+            "name": "benchmarks/expression.py::test_compile[10000-jax]",
+            "value": 28.888806979201103,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000914490183330794",
+            "extra": "mean: 34.615482761886426 msec\nrounds: 21"
+          },
+          {
+            "name": "benchmarks/expression.py::test_compile[10000-numba]",
+            "value": 3.901051769277786,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0012930227637039592",
+            "extra": "mean: 256.3411251999696 msec\nrounds: 5"
+          },
+          {
+            "name": "benchmarks/expression.py::test_compile[10000-tensorflow]",
+            "value": 13.154867248007866,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0016745441848348653",
+            "extra": "mean: 76.01749079994988 msec\nrounds: 5"
+          },
+          {
+            "name": "benchmarks/expression.py::test_data[3000-jax]",
+            "value": 839.0507382229431,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00007900707335984311",
+            "extra": "mean: 1.1918230381608834 msec\nrounds: 760"
+          },
+          {
+            "name": "benchmarks/expression.py::test_data[3000-numpy]",
+            "value": 1224.1081586845553,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000014515416453865427",
+            "extra": "mean: 816.9212768540116 usec\nrounds: 1145"
+          },
+          {
+            "name": "benchmarks/expression.py::test_data[3000-numba]",
+            "value": 1229.0750693589684,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00020630114998479522",
+            "extra": "mean: 813.6199528654959 usec\nrounds: 1082"
+          },
+          {
+            "name": "benchmarks/expression.py::test_data[3000-tensorflow]",
+            "value": 345.1938641038834,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000047888107146237425",
+            "extra": "mean: 2.896922871430466 msec\nrounds: 280"
+          },
+          {
+            "name": "benchmarks/expression.py::test_fit[1000-Minuit2-jax]",
+            "value": 26.362529673531405,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0006870479894090724",
+            "extra": "mean: 37.932626814794006 msec\nrounds: 27"
+          },
+          {
+            "name": "benchmarks/expression.py::test_fit[1000-Minuit2-numpy]",
+            "value": 27.84006234965184,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00013222110390087236",
+            "extra": "mean: 35.91945978571078 msec\nrounds: 28"
+          },
+          {
+            "name": "benchmarks/expression.py::test_fit[1000-Minuit2-numba]",
+            "value": 30.81439865240645,
+            "unit": "iter/sec",
+            "range": "stddev: 0.002524755203513033",
+            "extra": "mean: 32.45236135484036 msec\nrounds: 31"
+          },
+          {
+            "name": "benchmarks/expression.py::test_fit[1000-Minuit2-tensorflow]",
+            "value": 3.7483829148128787,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0034747136664767145",
+            "extra": "mean: 266.78170899995166 msec\nrounds: 5"
+          },
+          {
+            "name": "benchmarks/expression.py::test_fit[1000-ScipyMinimizer-jax]",
+            "value": 9.029594097351731,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0025645894479206883",
+            "extra": "mean: 110.74694933333579 msec\nrounds: 9"
+          },
+          {
+            "name": "benchmarks/expression.py::test_fit[1000-ScipyMinimizer-numpy]",
+            "value": 18.391303773070742,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0011977176173963706",
+            "extra": "mean: 54.37352415788155 msec\nrounds: 19"
+          },
+          {
+            "name": "benchmarks/expression.py::test_fit[1000-ScipyMinimizer-numba]",
+            "value": 21.92405244002188,
+            "unit": "iter/sec",
+            "range": "stddev: 0.003908622468527163",
+            "extra": "mean: 45.612005478262844 msec\nrounds: 23"
+          },
+          {
+            "name": "benchmarks/expression.py::test_fit[1000-ScipyMinimizer-tensorflow]",
+            "value": 1.0906331018796973,
+            "unit": "iter/sec",
+            "range": "stddev: 0.009914725049539901",
+            "extra": "mean: 916.8986328000756 msec\nrounds: 5"
+          },
+          {
+            "name": "benchmarks/precision.py::test_precision[float32-jax]",
+            "value": 1620.4353462000224,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00003182015034362713",
+            "extra": "mean: 617.118111095907 usec\nrounds: 36"
+          },
+          {
+            "name": "benchmarks/precision.py::test_precision[float32-tensorflow]",
+            "value": 364.46769572162947,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0005423268991290279",
+            "extra": "mean: 2.7437273913125426 msec\nrounds: 23"
+          },
+          {
+            "name": "benchmarks/precision.py::test_precision[float64-jax]",
+            "value": 775.8311568307996,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00008140052721514686",
+            "extra": "mean: 1.2889402432417254 msec\nrounds: 37"
+          },
+          {
+            "name": "benchmarks/precision.py::test_precision[float64-tensorflow]",
+            "value": 195.75721681077258,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00012107557518996441",
+            "extra": "mean: 5.108368499980481 msec\nrounds: 22"
+          },
+          {
+            "name": "benchmarks/unbinned_nll.py::test_unbinned_nll_normalization_formula[original-numpy]",
+            "value": 64.2468928869954,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0007440102710049583",
+            "extra": "mean: 15.564955051739414 msec\nrounds: 58"
+          },
+          {
+            "name": "benchmarks/unbinned_nll.py::test_unbinned_nll_normalization_formula[original-numba]",
+            "value": 110.36665283122562,
+            "unit": "iter/sec",
+            "range": "stddev: 0.001184035000996171",
+            "extra": "mean: 9.060707870965475 msec\nrounds: 93"
+          },
+          {
+            "name": "benchmarks/unbinned_nll.py::test_unbinned_nll_normalization_formula[original-jax]",
+            "value": 481.77692854982274,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000050985358119745576",
+            "extra": "mean: 2.075649415197319 msec\nrounds: 342"
+          },
+          {
+            "name": "benchmarks/unbinned_nll.py::test_unbinned_nll_normalization_formula[original-tensorflow]",
+            "value": 124.98007705325722,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0004018791390703039",
+            "extra": "mean: 8.001275271848922 msec\nrounds: 103"
+          },
+          {
+            "name": "benchmarks/unbinned_nll.py::test_unbinned_nll_normalization_formula[optimized-numpy]",
+            "value": 85.73168357339385,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0002841326554985242",
+            "extra": "mean: 11.664299105288327 msec\nrounds: 76"
+          },
+          {
+            "name": "benchmarks/unbinned_nll.py::test_unbinned_nll_normalization_formula[optimized-numba]",
+            "value": 122.65754599718018,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000773818821993212",
+            "extra": "mean: 8.152780099016406 msec\nrounds: 101"
+          },
+          {
+            "name": "benchmarks/unbinned_nll.py::test_unbinned_nll_normalization_formula[optimized-jax]",
+            "value": 572.7047636679031,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000631343539066664",
+            "extra": "mean: 1.746100370451737 msec\nrounds: 413"
+          },
+          {
+            "name": "benchmarks/unbinned_nll.py::test_unbinned_nll_normalization_formula[optimized-tensorflow]",
+            "value": 149.14189895203327,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00043446312196819445",
+            "extra": "mean: 6.705023920351303 msec\nrounds: 113"
+          },
+          {
+            "name": "benchmarks/unbinned_nll.py::test_unbinned_nll_estimator[numpy]",
+            "value": 268.9114248647869,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00036175414838128967",
+            "extra": "mean: 3.718696594995235 msec\nrounds: 279"
+          },
+          {
+            "name": "benchmarks/unbinned_nll.py::test_unbinned_nll_estimator[numba]",
+            "value": 367.3118190473557,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0007991538590485225",
+            "extra": "mean: 2.722482501634599 msec\nrounds: 305"
+          },
+          {
+            "name": "benchmarks/unbinned_nll.py::test_unbinned_nll_estimator[jax]",
+            "value": 711.8490697292458,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0002945841560277373",
+            "extra": "mean: 1.4047921708745836 msec\nrounds: 357"
+          },
+          {
+            "name": "benchmarks/unbinned_nll.py::test_unbinned_nll_estimator[tensorflow]",
+            "value": 378.0961209052733,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00008460137639787524",
+            "extra": "mean: 2.6448300966582408 msec\nrounds: 269"
           }
         ]
       }
